@@ -8,8 +8,9 @@
 |---|---|---|
 | A | 100 | `np.random.default_rng(20261006).choice(df["file"], 100, replace=False)` over all 6,751 records from `nde_dataset.load_frame()` |
 | B | 44 | 40 drawn with `default_rng(20261007)` from the 428 life reviews GPT-5.2 rated on judgment intensity, plus all 6 rated `harsh_condemning` (2 already drawn) |
+| C | 30 | `earth_alienation` only, for `notebooks/12_earth_alienation_reliability.ipynb`: `np.random.default_rng(20261221)`, 10 drawn from each GPT-5.2 stratum (yes_explicit ∪ implied, `no`, `not_mentioned`), shuffled. Codes in `earth_alienation_codes.jsonl` |
 
-Three accounts are in both sets. The notebook re-draws both samples and asserts that they match the coded accounts.
+Three accounts are in both sets A and B. Set C was coded from the narrative text alone (no title or date); its codes were committed before the comparison (literary-compilation commit `fcdd08a`). The notebook re-draws both samples and asserts that they match the coded accounts.
 
 ## Procedure
 
