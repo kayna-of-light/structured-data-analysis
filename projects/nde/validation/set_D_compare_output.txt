@@ -1,0 +1,77 @@
+Sample: D1 100, D2 75; accounts with an extracted exact age: 98
+
+== 1. Clinical status, three groups (decisive)
+Age-bearing accounts (test population): n = 98, agreement 83/98, kappa = 0.75 [0.63, 0.85] -> usable as extracted
+
+Three groups, age-bearing: rows = extraction, columns = second coder
+                         dead     not_dead      unknown
+dead                       39            0            2
+not_dead                    0           12            0
+unknown                     9            4           32
+D1 (archive-wide): n = 100, agreement 77/100, kappa = 0.64 [0.51, 0.76] -> convention-dependent
+D1, four categories: n = 100, agreement 63/100, kappa = 0.49 [0.36, 0.62] -> convention-dependent
+
+Four categories, D1: rows = extraction, columns = second coder
+                      implied           no      unknown     verified
+implied                    12            0            3           10
+no                          0           15            0            1
+unknown                    13            5           27            1
+verified                    4            0            0            9
+
+== 2. Age
+Both give an exact age: 78; within 1 year 78 (100%); identical 78 -> usable as extracted
+D1: coder finds an exact age in 20; extractor missed 2 (10%)
+D1: extractor gives an age the coder could not find: 5
+
+== 3. Any age reference (D1)
+age_reported: n = 100, agreement 89/100, kappa = 0.74 [0.58, 0.87] -> usable as extracted
+
+== 4. Cause, nine categories
+D1: n = 100, agreement 82/100, kappa = 0.78 [0.68, 0.86] -> usable as extracted
+
+Cause, D1: rows = extraction, columns = second coder
+                     accident cardiac_arre   childbirth combat_or_vi      illness not_specifie        other suicide_atte      surgery
+accident                   23            0            0            0            1            0            0            0            0
+cardiac_arrest              0            4            0            0            0            0            0            0            0
+childbirth                  1            0            8            0            0            0            0            0            0
+combat_or_viole             0            0            0            3            0            0            0            0            0
+illness                     1            3            0            0           20            1            1            0            2
+not_specified               0            0            0            0            0            0            2            0            0
+other                       1            0            0            0            0            0            6            0            0
+suicide_attempt             0            0            0            0            0            0            0            3            0
+surgery                     0            0            3            0            1            1            0            0           15
+Age-bearing: n = 98, agreement 90/98, kappa = 0.90 [0.83, 0.96] -> usable as extracted
+
+== Disagreements on the three clinical groups (age-bearing and D1)
+  iands-archive-through-march-11-2004-009.json: extraction unknown, coder implied | My chest instinctively heaved, forcing my lungs to breath water into them.
+  nderf-00918_jessica-w-nde-2710.json: extraction unknown, coder implied | looked down at my lifeless body ... When I came back to life
+  iands-don-t-move-out-of-the-light-or-you-will-never-leave-this-place.json: extraction unknown, coder no | it was really the tail end of a convulsion
+  nderf-13219_melody-m-sobe.json: extraction unknown, coder no | I entered my body again just as his head emerged. Then I pushed
+  nderf-02495_robert-l-nde-4893.json: extraction unknown, coder implied | he's not breathing... All of my friends were around me trying to revive me
+  nderf-03993_duane-s-nde-7743.json: extraction unknown, coder implied | at the time of my death, I hadn't believed in any form of reincarnation
+  nderf-02693_liz-g-nde-5168.json: extraction unknown, coder implied | he must have pulled me out and I must have been resuscitated
+  nderf-03041_julie-b-nde-22687.json: extraction unknown, coder implied | I felt happy, loved and realized I must have died
+  iands-i-m-home.json: extraction unknown, coder implied | without realising it, I had stopped breathing
+  nderf-04981_marijan-h-ste-9303-nde-9303.json: extraction unknown, coder no | I was completely awake and didn't even close my eyes.
+  nderf-03879_kevin-s-nde-7558.json: extraction implied, coder unknown | was in a deep coma. I was kept alive and on life support
+  nderf-03916_susan-f-ndes-7631-nde-7631.json: extraction unknown, coder implied | face-plant into the snow and stopped breathing ... then I was breathing again
+  nderf-05362_margie-c-probable-nde-9878.json: extraction unknown, coder no | Illness, trauma or other condition not considered life threatening.
+  nderf-03569_concetta-s-nde-5461.json: extraction implied, coder unknown | I was dying from internal bleeding
+  nderf-03558_donna-j-nde-7064.json: extraction unknown, coder implied | waking up bent over the thighs of a very large man who was pounding my back
+  nderf-00760_gabe-g-nde-2470.json: extraction unknown, coder implied | I think I died for awhile... I was alone when it happened
+  nderf-00318_heather-s-nde.json: extraction unknown, coder implied | I was lying on the cement beside the pool and being resuscitated
+  nderf-02653_katalin-f-nde-5118.json: extraction unknown, coder implied | he breathed life back into it ... I watched my body come up to catch my first breath
+  nderf-04603_dave-b-fde-23327-nde-23327.json: extraction unknown, coder no | the extreme fear ... returned somewhat diminished after I popped back into my body
+  nderf-01579_elisa-p-nde-3472.json: extraction unknown, coder implied | I was very sad because I was dead and I knew it clearly
+  nderf-02513_sergio-j-probable-nde-4806.json: extraction unknown, coder implied | they had to stop the heart with an electric drive
+  nderf-04727_steven-t-nde-8921.json: extraction no, coder verified | my heart suddenly stopped and was restarted with a defibrillator
+  iands-archive-through-april-10-2003-004.json: extraction implied, coder unknown | none
+  nderf-03065_carole-m-nde-6308.json: extraction unknown, coder verified | We were so afraid we were going to break your ribs because you are so fragile
+  nderf-05330_rose-k-ste-9829-nde-9829.json: extraction unknown, coder no | I don't know if I died I was sleeping
+  nderf-04096_andreas-probable-nde-7912.json: extraction unknown, coder no | I could 'see' my own heart pumping blood ... It was racing
+  nderf-33108_laurie-b.json: extraction implied, coder unknown | people are clinically dead at 17... my glucose level was at 20
+  nderf-02145_richard-r-nde-4332.json: extraction unknown, coder implied | I woke up lying on a mess table ... and realized a bed sheet covered me.
+  iands-held-back.json: extraction implied, coder unknown | taken back to a side ward with the expectation that I would die within hours
+  iands-archive-through-july-15-2002-009.json: extraction unknown, coder implied | It was the surgical team cheering. "Here she comes" "She's back"
+  nderf-02196_jacque-m-nde-4570.json: extraction unknown, coder implied | I understand that I've died
+  iands-man-visits-hell-hole-after-dying-of-sepsis.json: extraction unknown, coder implied | looking at my own dead self
