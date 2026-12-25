@@ -19,7 +19,7 @@ CAUSES = {"cardiac_arrest", "accident", "surgery", "illness", "childbirth", "sui
 
 def main(coder_dir):
     d = Path(coder_dir)
-    plan = json.load(open(HERE / "set_F_progress" / "coder_files.json"))
+    plan = json.load(open(HERE / "set_F_coder_files.json"))
     keys = json.load(open(HERE / "set_F_keys.json"))
     expected = [k for b in keys["batches"] for k in b]
     out, problems, seen = [], [], set()
