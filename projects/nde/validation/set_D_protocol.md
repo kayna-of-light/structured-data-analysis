@@ -30,6 +30,8 @@ As for sets A–C (`README.md`): each coder sees only what GPT-5.2 received (dat
 - A heart attack or cardiac arrest named as the event, not during surgery or childbirth → `cardiac_arrest`.
 - Complications during or right after an operation → `surgery`; during or right after giving birth, or a miscarriage → `childbirth`.
 - An intentional overdose or self-harm → `suicide_attempt`; an accidental overdose or poisoning → `other`.
+- Assault, abuse, war → `combat_or_violence`.
+- An illness, infection, allergic reaction or other medical condition not covered above → `illness`.
 - No physical crisis (sleep, meditation, prayer, fainting without injury, emotional crisis) → `other`.
 - No cause given → `not_specified`.
 
