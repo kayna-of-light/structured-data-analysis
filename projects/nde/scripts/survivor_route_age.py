@@ -197,6 +197,15 @@ def main():
     kd = kappa(a, b)
     print(f"  set F route vs set E agreed route: {sum(x == y for x, y in zip(a, b))}/{len(a)}, kappa = {kd:.2f}"
           f" -> {'consistent' if kd >= 0.80 else 'DRIFT: inspect before relying on set F'}")
+    for model in sorted({codes[k].get("coder_model", "?") for k in X if k in codes}):
+        aa, bb = [], []
+        for k in X:
+            rx, ry = COLLAPSE[main_exp(X[k])["route"]], COLLAPSE[main_exp(Y[k])["route"]]
+            if rx == ry and k in codes and codes[k].get("coder_model", "?") == model:
+                aa.append(rx)
+                bb.append(COLLAPSE[main_exp(codes[k])["route"]])
+        if aa:
+            print(f"    coded by {model}: {sum(x == y for x, y in zip(aa, bb))}/{len(aa)}, kappa = {kappa(aa, bb):.2f}")
 
     print("\n== Residual check: random accounts with no extracted age and no screen hit")
     ur = units(keys, codes, residual)

@@ -56,3 +56,11 @@ The ±5-point margin is set now: a difference smaller than that could not produc
 ## Limits stated in advance
 
 One coder per account in set F; reliability rests on set E (two instances of the same model). Accounts that give no age reference cannot enter the test; the residual check estimates how many are lost. The archive is itself a survivors' archive: people who did not come back are in neither group. Age at the experience is self-reported, often decades later.
+
+## Amendment, 2026-12-25 (before any set F code was inspected or analysed)
+
+**Coder model.** The first ten coder files (`batch_F01a` to `batch_F07`, 225 accounts) were coded by the same model as sets D and E (Claude Opus). That ran through the author's usage quota, so the remaining files are coded by Claude Sonnet, at most eight coders at a time. Every code line records which model produced it (`coder_model`).
+
+**Calibration before continuing.** Sonnet first codes the 98 accounts of set E (its three batches, same instructions as set F). It continues to the remaining set F files only if its collapsed route for the main experience agrees with set E's agreed route at κ ≥ 0.80, and its exact main-experience ages agree within one year in at least 90% of the pairs. If either fails, the instructions are reviewed before any further coding.
+
+**Reporting.** The drift check is reported separately for Opus-coded and Sonnet-coded accounts. The predictions, populations and decision rules above are unchanged.
