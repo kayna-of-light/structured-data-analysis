@@ -10,6 +10,7 @@
 | B | 44 | 40 drawn with `default_rng(20261007)` from the 428 life reviews GPT-5.2 rated on judgment intensity, plus all 6 rated `harsh_condemning` (2 already drawn) |
 | C | 30 | `earth_alienation` only, for `notebooks/12_earth_alienation_reliability.ipynb`: `np.random.default_rng(20261221)`, 10 drawn from each GPT-5.2 stratum (yes_explicit ∪ implied, `no`, `not_mentioned`), shuffled. Codes in `earth_alienation_codes.jsonl` |
 | D | 175 | `age_at_nde`, `nde_cause`, `clinical_status`: D1 = 100 drawn with `default_rng(20261225)` over all records; D2 = 75 drawn with `default_rng(20261226)` from records with an extracted exact age; five blind coders. Protocol `set_D_protocol.md`, codes `context_codes_D.jsonl`, results `set_D_results.md` |
+| E | 98 | The age-bearing accounts of set D, each read by two blind coders: every experience with its age and how the person came back (`route`), and every other age with what it refers to. Protocol `set_E_protocol.md`, codes `set_E_codes.jsonl`, results `set_E_results.md` |
 
 Three accounts are in both sets A and B. Set C was coded from the narrative text alone (no title or date); its codes were committed before the comparison (literary-compilation commit `fcdd08a`). The notebook re-draws both samples and asserts that they match the coded accounts.
 
