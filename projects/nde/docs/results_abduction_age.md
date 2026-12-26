@@ -29,7 +29,9 @@ Principal witness at the main episode, against the main experience of test 11's 
 | Near-death, revived by others | 240 | 70% | 18% | 8% | 3% | 1% |
 | Near-death, medicine | 646 | 33% | 22% | 17% | 13% | 15% |
 
-The abductees peak at 26–39. The near-death survivors who came round alone peak at 12–18. The catalogue does show the adolescent dip Bullard's investigators reported in 1995, but not their scarcity after 35–40: 18% are 40 or older, with principals of 69, 71, 72 and 77.
+The abductees peak at 26–39; the near-death survivors who came round alone peak at 12–18. Per year of age, abductees thin out sharply after 40 (the 40+ bin spans some forty years; principals of 69, 71, 72 and 77 are in it).
+
+**Check against Bullard's own count (registered).** Bullard graphs the claimed age of every witness at the time of abduction (vol. 1, Graph III-1, p. 46) and reads it as showing abductions to be "a hazard of youth": a peak in the twenties, then a decline that is "precipitous beyond 40" (vol. 1, p. 37). Read by eye (the graph is a column of marks for each year of age), it has the same shape as set G: peaks around 20 and 30, one to three witnesses per year of age after 40, the oldest 77. The decline after 40 that his investigators reported in 1995 is therefore already in the 1987 catalogue. What test 12 adds is that the decline is no steeper, as a share of all ages, than among near-death survivors brought back by medicine.
 
 ## Sensitivity (all descriptive)
 
@@ -48,14 +50,25 @@ The result is the same whichever unit is used:
 - **Earlier episodes:** 3 of 36 principals aged 40+ (8%) report an earlier episode, against 19 of 128 aged 12–39 (15%). Bullard's investigators' remark that most people with an experience after 35 also report earlier ones does not hold in the catalogue.
 - **Children:** 13% of abductees with an age were under 12 at the main episode, as expected for a catalogue that closes in 1985.
 
+## Exploratory: adults only (chosen after the result was known; not scored)
+
+The registered shares count every age, so they also depend on how each record was gathered at the young end: the catalogue holds few children and teenagers as main episodes (13% and 13%), the near-death archive many (adults writing about childhood; 32% and 36% among those who came round alone). Among adults only:
+
+| Share aged 40+ among those aged | Abductees | Came round alone | Medicine |
+|---|---|---|---|
+| 19 or older | 30/121 (24.8%) | 33/143 (23.1%) | 95/292 (32.5%) |
+| 26 or older | 30/79 (38.0%) | 33/75 (44.0%) | 95/180 (52.8%) |
+
+Among adults the abductees sit with the "came round alone" group (differences +1.7 points, 95% CI −8.5 to +12.1, and −6.0, CI −21.0 to +9.3) and below the medicine group (−7.7, CI −16.6 to +2.1; and −14.8, CI −27.0 to −1.6). The intervals are wide, and this cut was chosen after the registered result was seen, so it cannot replace the verdicts above. It does locate the registered miss: it comes mostly from the shortage of children and teenagers in the catalogue, which is where the two records were gathered most differently.
+
 ## What this means
 
-Statistically supported: in Bullard's catalogue, abductees by age resemble near-death survivors brought back by medicine, not those who came round on their own. The age filter the survivor hypothesis requires, in which older bodies do not come round from an unseen crisis, does not show in this record.
+Statistically supported: counted over all ages, abductees in Bullard's catalogue resemble near-death survivors brought back by medicine, not those who came round on their own. The registered test of the survivor hypothesis's age prediction is a miss.
 
-Interpretation: the scarcity after 35–40 that the hypothesis was built to explain comes from the impressions of thirteen investigators in 1995, not from a count. Bullard's own catalogue, counted case by case, does not show it. The investigators described a later population (Bullard's 1999 comparison of three eras finds captures moving from cars to bedrooms), so their curve may describe that population. The catalogue cannot test this, and no count of that later population is at hand.
+Interpretation: the miss rests on comparing shares across two records gathered in very different ways, and the exploratory cut above shows it comes mostly from the young end. Bullard did not choose cases to suit a thesis: he gathered the abduction reports he could find in the published literature (about 300, mainly from books and the leading UFO journals) and kept doubtful ones on purpose, so as not to load the sample with the "best" cases (vol. 1, introduction, pp. iii and ix). The selection that matters happened before him: who came forward, which cases investigators took up, what reached print. Children rarely become catalogued cases in their own right; in the near-death archive adults write about childhood experiences freely. Bullard himself notes that older people may be reluctant to report (vol. 1, p. 37). A clean test of the age prediction needs an abduction record gathered the way the near-death archive was, or a comparison restricted to adults registered before the data are seen; the catalogue cannot give the second any more, because its adult ages are now known.
 
-Test 11's result stands: inside the near-death archive, people who came round on their own are younger than those brought back by medicine. What fails is the step from that premise to the abduction record.
+Test 11's result is less exposed to this, because both of its groups come from one archive gathered one way: inside the near-death archive, people who came round on their own are younger than those brought back by medicine.
 
 ## Limits
 
-125 of 313 principal witnesses have no age band; cases without a mentioned age cannot enter, and whether an age is mentioned may depend on age. The summaries are Bullard's. The two records were gathered differently and decades apart. One coder per record, with a 60-record check by a second instance of the same model.
+125 of 313 principal witnesses have no age band; cases without a mentioned age cannot enter, and whether an age is mentioned may depend on age. The summaries are Bullard's. The two records were gathered differently and decades apart, and the comparison of shares is sensitive to that, above all at the young end. One coder per record, with a 60-record check by a second instance of the same model.
