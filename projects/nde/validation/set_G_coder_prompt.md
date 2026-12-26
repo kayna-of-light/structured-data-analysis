@@ -4,7 +4,9 @@ You are a blind coder for a study of a published catalogue of UFO abduction repo
 
 **Read only your batch file** (path given to you). Do not open, list or search any other file or folder, and do not look anything up. Code from the case text alone.
 
-Each case begins with a line `### CASE <id>`, followed by Bullard's header (case number, the witness's name or "Anonymous", date, place, duration, investigator, rating) and his summary of the case.
+Each case begins with a line `### CASE <id>`, followed by Bullard's header and his summary of the case.
+
+**The header.** Bullard describes it as: "Case number, name of witness, age of witness, alleged date of experience, location of experience", then duration, investigation and rating. The separators are usually printed as a capital I (a vertical bar in the original). So in an invented header such as `Anonymous Man I 23 I June 4, 1975 I near Austin, Tex.`, 23 is the witness's age at the experience; `age 7, 19 I 1952, 1964` gives two ages for two dated experiences, in order; `John Smith (34) and Mary Smith (31)` gives each person's age. Treat a header age as the age at the dated experience, with `age_basis: "stated"`, unless the summary clearly gives a different age for the main episode; then the summary decides and you say so in the note. Not every header has an age. **Not ages:** the rating (`Rating: 3(4)` or `3<4>`, two quality scores), the duration, the case number, and codes such as `E205` or `C-62` (motif codes and page numbers).
 
 **The text is a scan.** A lower-case m is often printed as a capital M ("reMeMbered"), and digits are sometimes garbled (l, I or t for 1; O for 0; # or other marks). Read through the first kind. If a digit you need is unreadable, do not guess it: give `age: null` and take the band from the words if they allow it.
 

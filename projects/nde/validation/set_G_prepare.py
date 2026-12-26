@@ -24,10 +24,15 @@ MARG = re.compile(r"(?<![\w\-])(?:[EABUXMWSTC85]|[EABUXMWTC][lIt])\s?[\dlIO]{2,3
                   r"(?:\s?[\(<][\d\?]+[\)>])?(?![\w])\s?[,\.]?")
 
 seg = b.segments(b.text())
+SOURCES = re.compile(r"\n\s*1\s?[\)>]\s")                  # the numbered source list follows the summary
+RATING = re.compile(r"R\s*a\s*t\s*i\s*n\s*g\s*:")
 
 
 def case(k):
-    s = re.split(r"\n\s*1\s?[\)>]\s", seg[k])[0]          # the numbered source list follows the summary
+    s = seg[k]
+    r = RATING.search(s)                                    # a marginal "1 )" in the header is not the source list
+    m = SOURCES.search(s, r.end() + 12 if r else len(" ".join(s.split()[:60])))
+    s = s[:m.start()] if m else s
     s = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", MARG.sub(" ", s))
     return f"### CASE {k}\n{re.sub(r'\s+', ' ', s).strip()}\n"
 
